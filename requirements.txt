@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+xgboost
+joblib
+faiss-cpu
+google-genai
+streamlit
+# optional, for RAG evaluation:
+# ragas
+# datasets
+# langchain-google-genai
